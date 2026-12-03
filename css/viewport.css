@@ -1,0 +1,1166 @@
+/* Responsive layout */
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* Portrait constellation base */
+@media (orientation: portrait) {
+  .constellation-arena {
+    width: min(580px, 92vw);
+    aspect-ratio: 1 / 1.06;
+    max-height: min(580px, 54dvh);
+  }
+}
+
+/* Tablet portrait */
+@media (min-width: 600px) and (max-width: 1024px) and (orientation: portrait) {
+  .back-link {
+    top: max(20px, env(safe-area-inset-top));
+    left: max(22px, env(safe-area-inset-left));
+    padding: 10px 18px;
+    font-size: 0.76rem;
+  }
+
+  .music-toggle {
+    top: max(20px, env(safe-area-inset-top));
+    right: max(22px, env(safe-area-inset-right));
+    width: 42px;
+    height: 42px;
+  }
+
+  .brand-watermark {
+    top: clamp(96px, 10.5vh, 136px);
+    gap: 8px;
+  }
+
+  .brand-names {
+    font-size: clamp(3.15rem, 6.8vw, 4.1rem);
+  }
+
+  .brand-heart {
+    width: clamp(24px, 3.2vw, 30px);
+    height: clamp(24px, 3.2vw, 30px);
+  }
+
+  .brand-date {
+    font-size: 1.08rem;
+    letter-spacing: 0.34em;
+  }
+
+  .experience {
+    padding: 72px 28px 36px;
+  }
+
+  body.is-started .experience {
+    padding: clamp(192px, 18.5vh, 224px) 28px 24px;
+  }
+
+  .riddle-card,
+  .letter-card,
+  .song-intro-card,
+  .finale-card {
+    margin-top: 0;
+  }
+
+  .opening-card,
+  .riddle-card,
+  .song-intro-card {
+    width: min(650px, 86vw);
+  }
+
+  .opening-card-inner,
+  .riddle-card-body,
+  .song-intro-inner {
+    padding: 42px 44px 36px;
+    gap: 17px;
+  }
+
+  .opening-title {
+    font-size: clamp(2.05rem, 4.4vw, 2.55rem);
+  }
+
+  .opening-message,
+  .riddle-message {
+    font-size: 1.12rem;
+    line-height: 1.66;
+  }
+
+  .riddle-title,
+  .song-intro-quote {
+    font-size: clamp(1.62rem, 3.4vw, 2.02rem);
+  }
+
+  .start-button,
+  .song-intro-btn,
+  .riddle-submit {
+    padding: 14px 36px;
+    font-size: 0.84rem;
+  }
+
+  .constellation-stage {
+    width: min(680px, 90vw);
+    gap: 18px;
+  }
+
+  .constellation-header {
+    width: min(640px, 88vw);
+  }
+
+  .constellation-header-body {
+    padding: 18px 32px 16px;
+  }
+
+  .constellation-subtitle {
+    font-size: 1.06rem;
+  }
+
+  .constellation-arena {
+    width: min(600px, 88vw);
+    max-height: min(540px, 47dvh);
+  }
+
+  .constellation-socket {
+    width: 40px;
+    height: 40px;
+  }
+
+  .constellation-star {
+    width: 58px;
+    height: 58px;
+  }
+
+  .constellation-star-svg {
+    width: 32px;
+    height: 32px;
+  }
+
+  .constellation-open-btn {
+    padding: 15px 34px;
+    font-size: 0.84rem;
+  }
+
+  .memory-popup-card,
+  .mini-popup-card {
+    width: min(500px, 84vw);
+    padding: 40px 36px 28px;
+  }
+
+  .royal-envelope {
+    width: min(520px, 82vw);
+    max-height: 325px;
+  }
+
+  .envelope-hint {
+    font-size: 1.1rem;
+  }
+
+  .letter-card {
+    width: min(690px, 88vw);
+    max-height: calc(100dvh - 266px);
+  }
+
+  .letter-card-inner {
+    padding: 34px 40px 24px;
+    gap: 16px;
+  }
+
+  .letter-title {
+    font-size: 1.78rem;
+  }
+
+  .letter-scroll {
+    max-height: min(460px, 43dvh);
+  }
+
+  .letter-paragraphs p {
+    font-size: 1.04rem;
+    line-height: 1.7;
+  }
+
+  .letter-signature {
+    font-size: 1.32rem;
+  }
+
+  .song-lyric-es {
+    font-size: clamp(2.65rem, 6.2vw, 3.65rem);
+  }
+
+  .song-lyric-en {
+    font-size: clamp(1.42rem, 3.2vw, 1.88rem);
+  }
+
+  .finale-card {
+    width: min(660px, 86vw);
+    max-height: calc(100dvh - 266px);
+  }
+
+  .finale-card-inner {
+    padding: 36px 40px 28px;
+    gap: 16px;
+  }
+
+  .finale-title {
+    font-size: 1.95rem;
+  }
+
+  .counter-box {
+    padding: 14px 10px;
+  }
+
+  .counter-value {
+    font-size: 2.05rem;
+  }
+
+  .wish-text {
+    font-size: 1rem;
+  }
+}
+
+/* Mobile portrait */
+@media (max-width: 599px) and (orientation: portrait) {
+  .back-link {
+    top: max(12px, env(safe-area-inset-top));
+    left: max(12px, env(safe-area-inset-left));
+    padding: 7px 12px 7px 9px;
+    font-size: 0.62rem;
+    letter-spacing: 0.06em;
+  }
+
+  .music-toggle {
+    top: max(12px, env(safe-area-inset-top));
+    right: max(12px, env(safe-area-inset-right));
+    width: 34px;
+    height: 34px;
+  }
+
+  .brand-watermark {
+    top: max(76px, calc(env(safe-area-inset-top) + 64px));
+    gap: 5px;
+  }
+
+  .brand-names {
+    font-size: clamp(2.28rem, 9.2vw, 2.75rem);
+  }
+
+  .brand-heart {
+    width: 19px;
+    height: 19px;
+  }
+
+  .brand-date {
+    font-size: 0.84rem;
+    letter-spacing: 0.26em;
+  }
+
+  .experience {
+    padding: 56px 14px 20px;
+  }
+
+  body.is-started .experience {
+    padding: 152px 14px 16px;
+  }
+
+  .opening-card,
+  .riddle-card,
+  .song-intro-card {
+    width: min(440px, 92vw);
+    margin-top: 0;
+  }
+
+  .opening-card-inner {
+    padding: clamp(30px, 4.6vh, 40px) 22px clamp(24px, 3.6vh, 32px);
+    gap: 14px;
+  }
+
+  .opening-title {
+    font-size: clamp(1.56rem, 6.5vw, 1.9rem);
+  }
+
+  .opening-message {
+    font-size: clamp(0.95rem, 4vw, 1.04rem);
+    line-height: 1.6;
+  }
+
+  .start-button {
+    width: 100%;
+    max-width: 260px;
+    padding: 13px 24px;
+  }
+
+  .riddle-card-body {
+    padding: 30px 20px 22px;
+    gap: 12px;
+  }
+
+  .riddle-title {
+    font-size: clamp(1.32rem, 5.5vw, 1.56rem);
+  }
+
+  .riddle-message {
+    font-size: clamp(0.9rem, 3.8vw, 0.98rem);
+  }
+
+  .riddle-form {
+    flex-direction: column;
+  }
+
+  .riddle-submit {
+    width: 100%;
+    padding: 13px 20px;
+  }
+
+  .constellation-stage {
+    width: 94vw;
+    gap: 10px;
+  }
+
+  .constellation-header {
+    width: 92vw;
+  }
+
+  .constellation-header-body {
+    padding: 12px 16px;
+    gap: 6px;
+  }
+
+  .constellation-subtitle {
+    font-size: clamp(0.84rem, 3.6vw, 0.94rem);
+  }
+
+  .constellation-arena {
+    width: 94vw;
+    aspect-ratio: 1 / 1.08;
+    max-height: min(375px, 45dvh);
+  }
+
+  .constellation-socket {
+    width: 34px;
+    height: 34px;
+  }
+
+  .constellation-star {
+    width: 48px;
+    height: 48px;
+  }
+
+  .constellation-open-btn {
+    width: min(340px, 90vw);
+    padding: 12px 18px;
+    font-size: 0.72rem;
+  }
+
+  .royal-envelope {
+    width: min(380px, 90vw);
+    aspect-ratio: 1.56 / 1;
+  }
+
+  .envelope-hint {
+    max-width: 30ch;
+    text-align: center;
+  }
+
+  .letter-card {
+    width: 93vw;
+    margin-top: 0;
+    max-height: calc(100dvh - 188px);
+  }
+
+  .letter-card-inner {
+    padding: 28px 24px 20px;
+    gap: 10px;
+  }
+
+  .letter-title {
+    font-size: clamp(1.34rem, 5.6vw, 1.6rem);
+  }
+
+  .letter-scroll {
+    max-height: clamp(185px, 40dvh, 340px);
+  }
+
+  .letter-paragraphs p {
+    font-size: clamp(0.9rem, 3.8vw, 0.98rem);
+    line-height: 1.6;
+  }
+
+  .letter-footer {
+    flex-wrap: wrap;
+    gap: 10px 8px;
+  }
+
+  .letter-seal-badge {
+    width: 30px;
+    height: 30px;
+  }
+
+  .letter-seal-main {
+    font-size: 0.96rem;
+  }
+
+  .letter-seal-sub {
+    font-size: 0.48rem;
+    letter-spacing: 0.13em;
+  }
+
+  .letter-footer-actions {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .letter-footer .letter-nav-btn,
+  .letter-footer .letter-skip-hint {
+    width: 100%;
+  }
+
+  .song-intro-inner {
+    padding: 32px 22px 26px;
+    gap: 14px;
+  }
+
+  .song-intro-quote {
+    font-size: clamp(1.34rem, 5.8vw, 1.64rem);
+  }
+
+  .song-lyrics-stage {
+    padding: 16px 12px;
+    gap: 12px;
+  }
+
+  .song-lyric-es {
+    font-size: clamp(2.05rem, 7.8vw, 2.65rem);
+  }
+
+  .song-lyric-en {
+    font-size: clamp(1.16rem, 4.7vw, 1.44rem);
+  }
+
+  .finale-card {
+    width: 92vw;
+    margin-top: 0;
+    max-height: calc(100dvh - 188px);
+  }
+
+  .finale-card-inner {
+    padding: 26px 18px 18px;
+    gap: 10px;
+  }
+
+  .counter-grid {
+    gap: 7px;
+  }
+
+  .counter-box {
+    padding: 10px 4px;
+  }
+
+  .counter-value {
+    font-size: clamp(1.3rem, 5.5vw, 1.6rem);
+  }
+
+  .counter-label {
+    font-size: 0.5rem;
+    letter-spacing: 0.1em;
+  }
+
+  .finale-subtitle {
+    font-size: 0.8rem;
+  }
+
+  .finale-wish-star-btn {
+    padding: 4px 12px 2px;
+    gap: 4px;
+  }
+
+  .wish-star-orb {
+    width: 46px;
+    height: 46px;
+  }
+
+  .wish-star-svg {
+    width: 32px;
+    height: 32px;
+  }
+
+  .wish-star-hint {
+    font-size: 0.78rem;
+  }
+
+  .finale-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .finale-actions .letter-nav-btn {
+    width: 100%;
+    padding: 10px 10px;
+    font-size: 0.66rem;
+  }
+}
+
+/* Compact mobile portrait */
+@media (max-width: 599px) and (max-height: 700px) and (orientation: portrait) {
+  .brand-watermark {
+    top: max(62px, calc(env(safe-area-inset-top) + 52px));
+  }
+
+  .brand-names {
+    font-size: clamp(2.05rem, 8.4vw, 2.38rem);
+  }
+
+  body.is-started .experience {
+    padding: 136px 12px 12px;
+  }
+
+  .card-crest {
+    top: -19px;
+    width: 38px;
+    height: 38px;
+  }
+
+  .constellation-arena {
+    max-height: 41dvh;
+  }
+
+  .letter-card {
+    margin-top: 0;
+    max-height: calc(100dvh - 162px);
+  }
+
+  .letter-scroll {
+    max-height: 31dvh;
+  }
+
+  .finale-card {
+    margin-top: 0;
+    max-height: calc(100dvh - 162px);
+  }
+
+  .finale-card-inner {
+    padding: 20px 16px 14px;
+    gap: 8px;
+  }
+
+  .wish-reveal {
+    padding: 7px 12px;
+  }
+
+  .wish-text {
+    font-size: 0.8rem;
+    line-height: 1.38;
+  }
+}
+
+/* Compact desktop landscape */
+@media (min-height: 541px) and (max-height: 750px) and (orientation: landscape) {
+  .brand-watermark {
+    top: clamp(50px, 7.6vh, 66px);
+    gap: 5px;
+  }
+
+  .brand-names {
+    font-size: clamp(2.68rem, 4.5vw, 3.55rem);
+  }
+
+  .brand-heart {
+    width: 24px;
+    height: 24px;
+  }
+
+  .brand-date {
+    font-size: 0.92rem;
+    letter-spacing: 0.32em;
+  }
+
+  .experience {
+    padding: 28px 18px 16px;
+  }
+
+  body.is-started .experience {
+    padding: 142px 18px 12px;
+  }
+
+  .riddle-card,
+  .letter-card,
+  .song-intro-card,
+  .finale-card {
+    margin-top: 0;
+  }
+
+  .letter-card,
+  .finale-card {
+    max-height: calc(100dvh - 170px);
+  }
+
+  .card-crest {
+    top: -18px;
+    width: 36px;
+    height: 36px;
+  }
+
+  .card-crest span {
+    font-size: 0.96rem;
+  }
+
+  .constellation-stage {
+    width: min(820px, 94vw);
+  }
+
+  .constellation-arena {
+    width: min(740px, 90vw);
+    max-height: 41dvh;
+  }
+
+  .song-lyric-es {
+    font-size: clamp(2.1rem, 4.2vw, 3.05rem);
+  }
+
+  .song-lyric-en {
+    font-size: clamp(1.2rem, 2.1vw, 1.54rem);
+  }
+
+  .letter-card-inner {
+    padding: 24px 32px 18px;
+    gap: 10px;
+  }
+
+  .letter-scroll {
+    max-height: clamp(160px, 31dvh, 225px);
+  }
+
+  .letter-paragraphs p {
+    font-size: 0.86rem;
+    line-height: 1.54;
+  }
+
+  .finale-card-inner,
+  .song-intro-inner {
+    padding: 22px 26px 14px;
+    gap: 8px;
+  }
+
+  .counter-box {
+    padding: 7px 6px;
+  }
+
+  .wish-reveal {
+    padding: 8px 14px;
+  }
+
+  .wish-text {
+    font-size: 0.84rem;
+    line-height: 1.42;
+  }
+}
+
+/* Short landscape */
+@media (max-height: 540px) and (orientation: landscape) {
+  .back-link {
+    top: max(8px, env(safe-area-inset-top));
+    left: max(12px, env(safe-area-inset-left));
+    padding: 5px 11px 5px 8px;
+    font-size: 0.58rem;
+    letter-spacing: 0.06em;
+  }
+
+  .music-toggle {
+    top: max(8px, env(safe-area-inset-top));
+    right: max(12px, env(safe-area-inset-right));
+    width: 30px;
+    height: 30px;
+  }
+
+  .brand-watermark {
+    top: max(18px, env(safe-area-inset-top));
+    gap: 2px;
+  }
+
+  .brand-names {
+    font-size: 1.72rem;
+  }
+
+  .brand-heart {
+    width: 15px;
+    height: 15px;
+  }
+
+  .brand-date {
+    font-size: 0.68rem;
+    letter-spacing: 0.24em;
+  }
+
+  .experience {
+    padding: 22px 18px 10px;
+  }
+
+  body.is-started .experience {
+    padding: 78px 18px 8px;
+  }
+
+  .card-crest {
+    top: -12px;
+    width: 26px;
+    height: 26px;
+  }
+
+  .card-crest span {
+    font-size: 0.8rem;
+  }
+
+  .card-kicker-pill {
+    padding: 3px 11px;
+    font-size: 0.56rem;
+    letter-spacing: 0.18em;
+  }
+
+  .card-filigree {
+    width: 16px;
+    height: 16px;
+  }
+
+  .card-filigree--tl,
+  .card-filigree--tr {
+    top: 10px;
+  }
+
+  .card-filigree--bl,
+  .card-filigree--br {
+    bottom: 10px;
+  }
+
+  .card-filigree--tl,
+  .card-filigree--bl {
+    left: 10px;
+  }
+
+  .card-filigree--tr,
+  .card-filigree--br {
+    right: 10px;
+  }
+
+  .card-filigree--gold.card-filigree--tl,
+  .card-filigree--gold.card-filigree--tr {
+    top: 8px;
+  }
+
+  .card-filigree--gold.card-filigree--bl,
+  .card-filigree--gold.card-filigree--br {
+    bottom: 8px;
+  }
+
+  .card-filigree--gold.card-filigree--tl,
+  .card-filigree--gold.card-filigree--bl {
+    left: 8px;
+  }
+
+  .card-filigree--gold.card-filigree--tr,
+  .card-filigree--gold.card-filigree--br {
+    right: 8px;
+  }
+
+  .opening-card {
+    width: min(560px, 84vw);
+  }
+
+  .opening-card-inner {
+    padding: 18px 26px 14px;
+    gap: 7px;
+  }
+
+  .opening-title {
+    font-size: 1.32rem;
+  }
+
+  .opening-message {
+    max-width: 52ch;
+    font-size: 0.84rem;
+    line-height: 1.4;
+  }
+
+  .start-button {
+    margin-top: 2px;
+    padding: 8px 24px;
+    font-size: 0.7rem;
+  }
+
+  .riddle-card {
+    width: min(580px, 86vw);
+    margin-top: 0;
+  }
+
+  .riddle-card-body {
+    padding: 18px 24px 12px;
+    gap: 6px;
+  }
+
+  .riddle-title {
+    font-size: 1.14rem;
+  }
+
+  .riddle-message {
+    max-width: 56ch;
+    font-size: 0.8rem;
+    line-height: 1.36;
+  }
+
+  .riddle-form {
+    flex-direction: row;
+    margin-top: 2px;
+  }
+
+  .riddle-input {
+    padding: 8px 12px;
+    font-size: 16px;
+  }
+
+  .riddle-submit {
+    width: auto;
+    padding: 8px 18px;
+    font-size: 0.68rem;
+  }
+
+  .mini-popup-card,
+  .memory-popup-card {
+    width: min(480px, 84vw);
+    max-height: 88dvh;
+    padding: 18px 22px 14px;
+    gap: 6px;
+  }
+
+  .memory-popup-card {
+    padding: 26px 24px 16px;
+    gap: 7px;
+  }
+
+  .memory-popup-crest {
+    width: 38px;
+    height: 38px;
+    top: -19px;
+  }
+
+  .memory-popup-note {
+    padding: 10px 16px;
+  }
+
+  .memory-popup-roman {
+    font-size: 5.6rem;
+  }
+
+  .memory-popup-orbit {
+    width: 180px;
+    height: 180px;
+  }
+
+  .memory-popup-footer {
+    gap: 6px;
+  }
+
+  .mini-popup-photo-wrap {
+    width: clamp(138px, 36dvh, 186px);
+    height: auto;
+    aspect-ratio: 1 / 1;
+    padding: 4px;
+    border-radius: 14px;
+    margin-bottom: 2px;
+  }
+
+  .mini-popup-photo {
+    border-radius: 10px;
+  }
+
+  .mini-popup-title {
+    font-size: 1.1rem;
+  }
+
+  .mini-popup-text {
+    max-width: 48ch;
+    font-size: 0.8rem;
+    line-height: 1.4;
+  }
+
+  .mini-popup-btn {
+    margin-top: 2px;
+    padding: 7px 18px;
+    font-size: 0.64rem;
+  }
+
+  .constellation-stage {
+    width: min(700px, 90vw);
+    gap: 5px;
+  }
+
+  .constellation-header {
+    width: min(640px, 88vw);
+  }
+
+  .constellation-header-body {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 12px;
+    padding: 7px 16px;
+  }
+
+  .constellation-subtitle {
+    font-size: 0.76rem;
+  }
+
+  .constellation-arena {
+    width: min(560px, 84vw, calc(43dvh * 2.15));
+    aspect-ratio: 2.15 / 1;
+    max-height: 43dvh;
+  }
+
+  .constellation-socket {
+    width: 28px;
+    height: 28px;
+  }
+
+  .constellation-star {
+    width: 40px;
+    height: 40px;
+  }
+
+  .constellation-star-svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .constellation-star-num {
+    font-size: 0.68rem;
+    bottom: -6px;
+  }
+
+  .constellation-open-btn {
+    margin-top: 0;
+    padding: 7px 20px;
+    font-size: 0.66rem;
+  }
+
+  .envelope-stage {
+    gap: 6px;
+  }
+
+  .royal-envelope {
+    height: min(188px, 55dvh);
+    width: auto;
+    aspect-ratio: 1.65 / 1;
+  }
+
+  .royal-envelope.is-open .envelope-slip {
+    transform: translateY(-44%) scale(1.02);
+  }
+
+  .envelope-seal {
+    width: 42px;
+    height: 42px;
+  }
+
+  .envelope-hint {
+    font-size: 0.78rem;
+  }
+
+  .letter-card {
+    width: min(660px, 90vw);
+    margin-top: 0;
+    max-height: calc(100dvh - 90px);
+  }
+
+  .letter-card-inner {
+    padding: 20px 30px 20px;
+    gap: 6px;
+  }
+
+  .letter-header-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    padding-top: 2px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid rgba(222, 192, 132, 0.22);
+  }
+
+  .letter-header-row .card-divider--left {
+    display: none;
+  }
+
+  .letter-monogram-frame {
+    width: min(260px, 60%);
+  }
+
+  .letter-monogram-initial {
+    font-size: clamp(3.6rem, 8vw, 5.2rem);
+  }
+
+  .letter-monogram-amp {
+    font-size: clamp(2.7rem, 6vw, 4rem);
+  }
+
+  .letter-title {
+    font-size: 1.1rem;
+  }
+
+  .letter-scroll {
+    max-height: none;
+  }
+
+  .letter-paragraphs p {
+    font-size: 0.82rem;
+    line-height: 1.48;
+  }
+
+  .letter-signature {
+    margin: 6px 0 2px;
+    font-size: 0.94rem;
+  }
+
+  .letter-footer {
+    padding-top: 6px;
+    min-height: 34px;
+  }
+
+  .letter-seal-badge {
+    width: 26px;
+    height: 26px;
+  }
+
+  .letter-seal-badge svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  .letter-seal-main {
+    font-size: 0.86rem;
+  }
+
+  .letter-seal-sub {
+    display: none;
+  }
+
+  .letter-skip-hint {
+    padding: 5px 12px;
+    font-size: 0.58rem;
+  }
+
+  .letter-nav-btn {
+    padding: 7px 16px;
+    font-size: 0.64rem;
+  }
+
+  .song-intro-card {
+    width: min(540px, 84vw);
+    margin-top: 0;
+  }
+
+  .song-intro-inner {
+    padding: 18px 24px 14px;
+    gap: 8px;
+  }
+
+  .song-intro-quote {
+    max-width: 36ch;
+    font-size: 1.16rem;
+  }
+
+  .song-intro-btn {
+    padding: 8px 20px;
+  }
+
+  .song-lyrics-stage {
+    min-height: 92px;
+    padding: 8px 16px;
+    gap: 6px;
+  }
+
+  .song-lyric-es {
+    font-size: clamp(1.62rem, 3.9vw, 2.22rem);
+  }
+
+  .song-lyric-en {
+    font-size: clamp(1.02rem, 2.3vw, 1.26rem);
+  }
+
+  .finale-card {
+    width: min(650px, 90vw);
+    margin-top: 0;
+    max-height: calc(100dvh - 90px);
+  }
+
+  .finale-card-inner {
+    padding: 12px 20px 8px;
+    gap: 5px;
+  }
+
+  .finale-title {
+    font-size: 1.14rem;
+  }
+
+  .finale-subtitle,
+  .finale-card-inner > .card-divider {
+    display: none;
+  }
+
+  .finale-actions {
+    flex-direction: row;
+    gap: 10px;
+    padding-top: 6px;
+  }
+
+  .counter-box {
+    padding: 5px 6px;
+  }
+
+  .counter-value {
+    font-size: 1.12rem;
+  }
+
+  .counter-label {
+    font-size: 0.54rem;
+  }
+
+  .finale-wish-star-btn {
+    padding: 2px 12px 0;
+    gap: 2px;
+  }
+
+  .wish-star-orb {
+    width: 38px;
+    height: 38px;
+  }
+
+  .wish-star-svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  .wish-star-hint {
+    font-size: 0.72rem;
+  }
+
+  .wish-reveal {
+    padding: 5px 12px;
+  }
+
+  .wish-badge {
+    font-size: 0.54rem;
+  }
+
+  .wish-text {
+    font-size: 0.74rem;
+    line-height: 1.3;
+  }
+
+  .finale-actions {
+    flex-direction: row;
+    gap: 10px;
+  }
+
+  .finale-actions .letter-nav-btn {
+    width: auto;
+    padding: 6px 14px;
+    font-size: 0.62rem;
+  }
+}

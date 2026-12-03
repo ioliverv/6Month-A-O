@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#06122c" />
+  <meta name="description"
+    content="6 meses a tu lado… hoy quiero que recordemos todo lo que hemos vivido juntos y lo feliz que me has hecho, amor." />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://ioliverv.github.io/6MONTH-A-O/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Anahí &amp; Oliver" />
+  <meta property="og:url" content="https://ioliverv.github.io/6MONTH-A-O/" />
+  <meta property="og:title" content="✨ 6 Meses Juntos ✨ Anahí &amp; Oliver 🤍" />
+  <meta property="og:description"
+    content="6 meses a tu lado… hoy quiero que recordemos todo lo que hemos vivido juntos y lo feliz que me has hecho, amor." />
+  <meta property="og:image" content="https://ioliverv.github.io/6MONTH-A-O/assets/og-preview.jpg" />
+  <meta property="og:image:secure_url" content="https://ioliverv.github.io/6MONTH-A-O/assets/og-preview.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt"
+    content="Constelación de corazón con seis estrellas doradas y las iniciales A &amp; O bajo la aurora boreal" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="✨ 6 Meses Juntos ✨ Anahí &amp; Oliver 🤍" />
+  <meta name="twitter:description"
+    content="6 meses a tu lado… hoy quiero que recordemos todo lo que hemos vivido juntos y lo feliz que me has hecho, amor." />
+  <meta name="twitter:image" content="https://ioliverv.github.io/6MONTH-A-O/assets/og-preview.jpg" />
+
+  <title>✨ 6 Meses Juntos ✨ Anahí &amp; Oliver 🤍</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg?v=6m" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;1,400;1,500&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/winter.css" />
+  <link rel="stylesheet" href="./css/scenes.css?v=23" />
+  <link rel="stylesheet" href="./css/viewport.css?v=15" />
+  <script type="importmap">
+      {
+        "imports": {
+          "gsap": "./js/vendor/gsap.js"
+        }
+      }
+    </script>
+</head>
+
+<body>
+  <div id="background-stage" class="background-stage" aria-hidden="true">
+    <canvas id="aurora-canvas" class="aurora-canvas"></canvas>
+    <canvas id="starfall-canvas" class="starfall-canvas"></canvas>
+  </div>
+
+  <a id="back-link" class="back-link" href="https://ioliverv.github.io/TimeTogether-AO/"
+    aria-label="Volver a nuestras cartas">
+    <svg class="back-link-icon" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M15.5 5.5 9 12l6.5 6.5" />
+    </svg>
+    <span>Volver a nuestras cartas</span>
+  </a>
+
+  <button id="music-toggle" class="music-toggle" type="button" aria-label="Pausar o reproducir música de fondo"
+    aria-pressed="false" title="Música de fondo" hidden>
+    <svg class="music-icon music-icon--on" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M9 18V6.5l11-2V16" />
+      <circle cx="6.5" cy="18" r="2.5" />
+      <circle cx="17.5" cy="16" r="2.5" />
+    </svg>
+    <svg class="music-icon music-icon--off" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M9 18V6.5l11-2V16" />
+      <circle cx="6.5" cy="18" r="2.5" />
+      <circle cx="17.5" cy="16" r="2.5" />
+      <line x1="3" y1="3" x2="21" y2="21" />
+    </svg>
+  </button>
+
+  <audio id="bg-music" src="./assets/musica.mp3" loop preload="auto"></audio>
+  <audio id="dedicated-music" src="./assets/cancion-dedicada.mp3" preload="auto"></audio>
+
+  <header class="brand-watermark" aria-label="Anahí y Oliver, 5 de diciembre de 2026">
+    <div id="brand-row" class="brand-row">
+      <svg class="brand-heart" viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          d="M12 20.6c-.35 0-.7-.13-.98-.38C6.2 15.94 3 12.96 3 9.2 3 6.32 5.24 4.2 8.05 4.2c1.64 0 3.16.78 3.95 2.02.79-1.24 2.31-2.02 3.95-2.02 2.81 0 5.05 2.12 5.05 5 0 3.76-3.2 6.74-8.02 11.02-.28.25-.63.38-.98.38Z" />
+      </svg>
+      <span class="brand-names">Anahí <span class="brand-amp">&amp;</span> Oliver</span>
+      <svg class="brand-heart" viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          d="M12 20.6c-.35 0-.7-.13-.98-.38C6.2 15.94 3 12.96 3 9.2 3 6.32 5.24 4.2 8.05 4.2c1.64 0 3.16.78 3.95 2.02.79-1.24 2.31-2.02 3.95-2.02 2.81 0 5.05 2.12 5.05 5 0 3.76-3.2 6.74-8.02 11.02-.28.25-.63.38-.98.38Z" />
+      </svg>
+    </div>
+    <time id="brand-date" class="brand-date" datetime="2026-12-05">05 · Diciembre · 2026</time>
+  </header>
+
+  <main id="app" class="experience">
+    <section id="opening-card" class="opening-card card-ornate" aria-label="6 meses juntos">
+      <div class="card-crest" aria-hidden="true"><span>✨</span></div>
+      <span class="card-filigree card-filigree--tl" aria-hidden="true"></span>
+      <span class="card-filigree card-filigree--tr" aria-hidden="true"></span>
+      <span class="card-filigree card-filigree--bl" aria-hidden="true"></span>
+      <span class="card-filigree card-filigree--br" aria-hidden="true"></span>
+
+      <div class="opening-card-inner">
+        <span class="card-kicker-pill"><span class="icon-white">❄️</span> 05 · Diciembre · 2026 <span
+            class="icon-white">✨</span></span>
+
+        <h1 class="opening-title">Seis meses juntos</h1>
+
+        <div class="card-divider" aria-hidden="true"><span>🤍</span></div>
+
+        <p class="opening-message">
+          Seis meses después, sigues siendo la persona que más ilusión me hace ver, mi pensamiento favorito y con quien
+          quiero vivir todos esos momentos bonitos que todavía nos esperan.
+        </p>
+
+        <button id="start-btn" class="start-button" type="button">
+          <span class="start-button-heart" aria-hidden="true">❤️</span>
+          <span>Empezar</span>
+          <span class="start-button-heart" aria-hidden="true">❤️</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="riddle-card" class="riddle-card card-ornate" aria-label="Adivina la película" hidden>
+      <div class="card-crest" aria-hidden="true"><span>🎬</span></div>
+      <span class="card-filigree card-filigree--tl" aria-hidden="true"></span>
+      <span class="card-filigree card-filigree--tr" aria-hidden="true"></span>
+      <span class="card-filigree card-filigree--bl" aria-hidden="true"></span>
+      <span class="card-filigree card-filigree--br" aria-hidden="true"></span>
+
+      <div class="riddle-card-body">
+        <span class="card-kicker-pill"><span class="icon-white">✨</span> Una pequeña pista <span
+            class="icon-white">✨</span></span>
+
+        <h2 class="riddle-title">¿Este cielo no te recuerda a una película que vimos juntos?</h2>
+
+        <div class="card-divider" aria-hidden="true"><span>⭐</span></div>
+
+        <p class="riddle-message">
+          Mira con atención el cielo y las estrellas fugaces. Quizá te recuerden a una pelicula que compartimos juntos.
+          Escribe el nombre de esa película para descubrir la pequeña sorpresa que te espera.
+        </p>
+
+        <form id="riddle-form" class="riddle-form" novalidate>
+          <input id="movie-input" class="riddle-input" type="text" placeholder="Escribe el nombre de la película..."
+            autocomplete="off" autocapitalize="sentences" spellcheck="false" aria-label="Nombre de la película" />
+          <button id="movie-submit-btn" class="riddle-submit" type="submit">
+            <span>Continuar</span>
+          </button>
+        </form>
+
+        <p id="riddle-feedback" class="riddle-feedback" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+    <div id="riddle-popup" class="mini-popup-backdrop" role="dialog" aria-modal="true"
+      aria-labelledby="riddle-popup-title" hidden>
+      <div class="mini-popup-card card-ornate">
+        <span class="card-filigree card-filigree--tl" aria-hidden="true"></span>
+        <span class="card-filigree card-filigree--tr" aria-hidden="true"></span>
+        <span class="card-filigree card-filigree--bl" aria-hidden="true"></span>
+        <span class="card-filigree card-filigree--br" aria-hidden="true"></span>
+        <div class="mini-popup-photo-wrap">
+          <img id="riddle-popup-photo" class="mini-popup-photo" src="./assets/dogs/dog-6.jpg" alt="Perrito curioso" />
+        </div>
+        <h3 id="riddle-popup-title" class="mini-popup-title"></h3>
+        <div class="card-divider card-divider--sm" aria-hidden="true"><span>✦</span></div>
+        <p id="riddle-popup-text" class="mini-popup-text"></p>
+        <button id="riddle-popup-close" class="mini-popup-btn" type="button">Intentar de nuevo</button>
+      </div>
+    </div>
+
+    <!-- Constellation scene -->
+    <section id="constellation-stage" class="constellation-stage" aria-label="Nuestra constelación de 6 meses" hidden>
+      <div id="constellation-header" class="constellation-header card-ornate">
+        <span class="card-filigree card-filigree--tl" aria-hidden="true"></span>
+        <span class="card-filigree card-filigree--tr" aria-hidden="true"></span>
+        <span class="card-filigree card-filigree--bl" aria-hidden="true"></span>
+        <span class="card-filigree card-filigree--br" aria-hidden="true"></span>
+        <div class="constellation-header-body">
+          <span id="constellation-counter" class="card-kicker-pill card-kicker-pill--gold">
+            <span class="icon-white">✨</span> Nuestros seis meses juntos · 0 / 6 <span class="icon-white">✨</span>
+          </span>
+          <p id="constellation-subtitle" class="constellation-subtitle">
+            Arrastra cada estrella hasta su lugar en el corazón para descubrir cada recuerdo.
+          </p>
+        </div>
+      </div>
+
+      <div id="constellation-arena" class="constellation-arena" aria-label="Corazón de 6 estrellas">
+        <svg id="constellation-lines" class="constellation-lines" viewBox="0 0 200 100" preserveAspectRatio="none"
+          aria-hidden="true"></svg>
+        <div id="constellation-sockets" class="constellation-sockets" aria-hidden="true"></div>
+        <div id="constellation-nodes" class="constellation-nodes"></div>
+      </div>
+
+      <button id="open-letter-btn" class="constellation-open-btn" type="button" hidden>
+        <span>Abrir carta</span>
+      </button>
+    </section>
+
+    <!-- Constellation memory popup -->
+    <div id="constellation-popup" class="mini-popup-backdrop" role="dialog" aria-modal="true"
+      aria-labelledby="constellation-popup-title" hidden>
+      <div class="mini-popup-card memory-popup-card card-ornate">
+        <div class="card-crest memory-popup-crest" aria-hidden="true">
+          <span id="constellation-popup-icon">✨</span>
+        </div>
+        <span class="card-filigree card-filigree--tl" aria-hidden="true"></span>
+        <span class="card-filigree card-filigree--tr" aria-hidden="true"></span>
+        <span class="card-filigree card-filigree--bl" aria-hidden="true"></span>
+        <span class="card-filigree card-filigree--br" aria-hidden="true"></span>
+
+        <div class="memory-popup-watermark" aria-hidden="true">
+          <svg class="memory-popup-orbit" viewBox="0 0 240 240" fill="none">
+            <circle cx="120" cy="120" r="102" stroke="rgba(240, 222, 184, 0.14)" stroke-width="1" />
+            <circle cx="120" cy="120" r="90" stroke="rgba(240, 222, 184, 0.09)" stroke-width="0.85"
+              stroke-dasharray="3 6" />
+          </svg>
+          <span id="constellation-popup-roman" class="memory-popup-roman">I</span>
+        </div>
+
+        <div class="memory-popup-header-group">
+          <div class="memory-popup-kicker-row">
+            <span class="memory-popup-spark" aria-hidden="true">✦</span>
+            <span id="constellation-popup-month" class="card-kicker-pill card-kicker-pill--gold"></span>
+            <span class="memory-popup-spark" aria-hidden="true">✦</span>
+          </div>
+          <span id="constellation-popup-recuerdo" class="memory-popup-recuerdo">Recuerdo 1 de 6</span>
+        </div>
+
+        <h3 id="constellation-popup-title" class="mini-popup-title memory-popup-title"></h3>
+
+        <div class="card-divider card-divider--sm" aria-hidden="true"><span>🤍</span></div>
+
+        <div class="memory-popup-note">
+          <p id="constellation-popup-text" class="mini-popup-text memory-popup-text"></p>
+        </div>
+
+        <div id="constellation-popup-dots" class="memory-popup-dots" aria-hidden="true"></div>
+
+        <div class="memory-popup-footer">
+          <span id="constellation-popup-meta" class="memory-popup-meta">Anahí &amp; Oliver</span>
+          <button id="constellation-popup-close" class="mini-popup-btn memory-popup-btn" type="button">Cerrar</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Envelope -->
+    <section id="envelope-stage" class="envelope-stage" aria-label="Sobre de la carta de 6 meses" hidden>
+      <button id="royal-envelope" class="royal-envelope" type="button" aria-label="Abrir el sobre de nuestra carta">
+        <div class="envelope-back" aria-hidden="true"></div>
+        <div class="envelope-slip" aria-hidden="true">
+          <span class="envelope-slip-line">Para Anahí</span>
+          <span class="envelope-slip-sub">6 Meses Juntos</span>
+        </div>
+        <div class="envelope-pocket" aria-hidden="true">
+          <div class="envelope-pocket-inner">
+            <span class="envelope-to">Para Anahí</span>
+            <span class="envelope-from">De Oliver · 05 · Diciembre · 2026</span>
+          </div>
+        </div>
+        <div class="envelope-flap" aria-hidden="true"></div>
+        <div class="envelope-seal" aria-hidden="true">
+          <span class="envelope-seal-icon">🤍</span>
+        </div>
+      </button>
+
+      <p id="envelope-hint" class="envelope-hint">
+        <span class="icon-white">✨</span> Toca el sello para leer la carta <span
+          class="icon-white">✨</span>
+      </p>
+    </section>
+
+    <!-- Letter -->
+    <section id="letter-card" class="letter-plaque-gold letter-card card-ornate--gold" aria-label="Carta de 6 meses"
+      hidden>
+      <div class="card-crest card-crest--gold card-crest--svg" aria-hidden="true">
+        <svg class="crest-letter-svg" viewBox="0 0 24 24" fill="none">
+          <rect x="3" y="5.5" width="18" height="13" rx="2.4" stroke="#fff4d2" stroke-width="1.5" />
+          <path d="M4.2 7.2L12 12.8L19.8 7.2" stroke="#f0d18a" stroke-width="1.4" stroke-linecap="round"
+            stroke-linejoin="round" />
+          <path
+            d="M12 15.8C12 15.8 9.6 14.1 9.6 12.6C9.6 11.75 10.25 11.2 10.95 11.2C11.42 11.2 11.8 11.46 12 11.82C12.2 11.46 12.58 11.2 13.05 11.2C13.75 11.2 14.4 11.75 14.4 12.6C14.4 14.1 12 15.8 12 15.8Z"
+            fill="#ffe7a6" />
+        </svg>
+      </div>
+      <span class="card-filigree card-filigree--gold card-filigree--tl" aria-hidden="true"></span>
+      <span class="card-filigree card-filigree--gold card-filigree--tr" aria-hidden="true"></span>
+      <span class="card-filigree card-filigree--gold card-filigree--bl" aria-hidden="true"></span>
+      <span class="card-filigree card-filigree--gold card-filigree--br" aria-hidden="true"></span>
+
+      <div class="letter-card-inner">
+        <div class="letter-monogram-bg" aria-hidden="true">
+          <svg class="letter-monogram-frame" viewBox="0 0 320 220" fill="none">
+            <ellipse cx="160" cy="110" rx="126" ry="86" stroke="rgba(232, 200, 132, 0.24)" stroke-width="1" />
+            <ellipse cx="160" cy="110" rx="116" ry="77" stroke="rgba(232, 200, 132, 0.14)" stroke-width="0.9"
+              stroke-dasharray="3 5" />
+            <path d="M160 12 L162.5 21.5 L172 24 L162.5 26.5 L160 36 L157.5 26.5 L148 24 L157.5 21.5 Z"
+              fill="rgba(246, 222, 160, 0.42)" />
+            <path d="M160 184 L162.5 193.5 L172 196 L162.5 198.5 L160 208 L157.5 198.5 L148 196 L157.5 193.5 Z"
+              fill="rgba(246, 222, 160, 0.42)" />
+            <circle cx="34" cy="110" r="2.2" fill="rgba(164, 232, 255, 0.36)" />
+            <circle cx="286" cy="110" r="2.2" fill="rgba(164, 232, 255, 0.36)" />
+          </svg>
+          <div class="letter-monogram-text">
+            <span class="letter-monogram-initial">A</span>
+            <span class="letter-monogram-amp">&amp;</span>
+            <span class="letter-monogram-initial">O</span>
+          </div>
+        </div>
+
+        <canvas id="letter-star-canvas" class="letter-star-canvas" aria-hidden="true"></canvas>
+        <div class="letter-header-row">
+          <span id="letter-eyebrow" class="card-kicker-pill card-kicker-pill--gold"></span>
+          <h2 id="letter-title" class="letter-title"></h2>
+          <div class="card-divider card-divider--gold card-divider--left" aria-hidden="true"><span>✦</span></div>
+        </div>
+
+        <div id="letter-scroll" class="letter-scroll" title="Toca la carta para mostrarla completa">
+          <div id="letter-paragraphs" class="letter-paragraphs"></div>
+          <p id="letter-signature" class="letter-signature" hidden></p>
+        </div>
+
+        <div class="letter-footer">
+          <div class="letter-seal-emblem" aria-hidden="true">
+            <span class="letter-seal-badge">
+              <svg viewBox="0 0 28 28" fill="none">
+                <path d="M14 2.5 L15.9 10.6 L24 12.5 L15.9 14.4 L14 22.5 L12.1 14.4 L4 12.5 L12.1 10.6 Z" fill="#ffe8a8"
+                  opacity="0.92" />
+                <circle cx="14" cy="12.5" r="2.1" fill="#ffffff" />
+                <circle cx="21" cy="20.5" r="1.2" fill="#9eeeff" opacity="0.85" />
+                <circle cx="7" cy="20.5" r="1.2" fill="#ffdca0" opacity="0.85" />
+              </svg>
+            </span>
+            <div class="letter-seal-copy">
+              <span class="letter-seal-main">6 Meses Juntos</span>
+              <span class="letter-seal-sub">✦ Anahí &amp; Oliver · XII · 2026 ✦</span>
+            </div>
+          </div>
+
+          <div class="letter-footer-actions">
+            <button id="letter-skip-hint" class="letter-skip-hint" type="button">Mostrar completa ✦</button>
+            <button id="letter-finish-btn" class="letter-nav-btn letter-nav-btn--gold" type="button" hidden>
+              Ahora solo una cosa más ✦
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Song intro -->
+    <section id="song-intro-card" class="letter-plaque-gold song-intro-card card-ornate--gold"
+      aria-label="Antes de la canción" hidden>
+      <div class="card-crest card-crest--gold" aria-hidden="true"><span>🤍</span></div>
+      <span class="card-filigree card-filigree--gold card-filigree--tl" aria-hidden="true"></span>
+      <span class="card-filigree card-filigree--gold card-filigree--tr" aria-hidden="true"></span>
+      <span class="card-filigree card-filigree--gold card-filigree--bl" aria-hidden="true"></span>
+      <span class="card-filigree card-filigree--gold card-filigree--br" aria-hidden="true"></span>
+
+      <div class="song-intro-inner">
+        <span class="card-kicker-pill card-kicker-pill--gold">
+          <span class="icon-white">✨</span> Una última cosa <span class="icon-white">✨</span>
+        </span>
+
+        <h2 class="song-intro-quote">
+          “Sabes, ahora solo quiero decirte que quiero ser completamente tuyo.”
+        </h2>
+
+        <div class="card-divider card-divider--gold card-divider--sm" aria-hidden="true"><span>✦</span></div>
+
+        <button id="song-intro-btn" class="letter-nav-btn letter-nav-btn--gold song-intro-btn" type="button">
+          Escuchar esta canción ✦
+        </button>
+      </div>
+    </section>
+
+    <!-- Song lyrics -->
+    <section id="song-card" class="song-sky-stage" aria-label="Canción dedicada" hidden>
+      <div id="song-lyrics-stage" class="song-lyrics-stage" aria-live="polite">
+        <canvas id="song-star-canvas" class="song-star-canvas" aria-hidden="true"></canvas>
+        <div id="song-lyric-motif" class="song-lyric-motif" aria-hidden="true"></div>
+        <p id="song-lyric-es" class="song-lyric-es"></p>
+        <p id="song-lyric-en" class="song-lyric-en"></p>
+      </div>
+    </section>
+
+    <!-- Finale -->
+    <section id="finale-card" class="letter-plaque-gold finale-card card-ornate--gold"
+      aria-label="Cierre y contador de tiempo juntos" hidden>
+      <div class="card-crest card-crest--gold card-crest--svg" aria-hidden="true">
+        <svg class="crest-finale-svg" viewBox="0 0 24 24" fill="none">
+          <path d="M12 2.4L13.45 7.45L18.5 8.9L13.45 10.35L12 15.4L10.55 10.35L5.5 8.9L10.55 7.45L12 2.4Z"
+            fill="#ffeab0" />
+          <path
+            d="M12 21.2C12 21.2 8.7 18.85 8.7 16.85C8.7 15.72 9.58 14.95 10.55 14.95C11.18 14.95 11.72 15.3 12 15.78C12.28 15.3 12.82 14.95 13.45 14.95C14.42 14.95 15.3 15.72 15.3 16.85C15.3 18.85 12 21.2 12 21.2Z"
+            fill="#fff6dc" />
+          <circle cx="18.6" cy="15.2" r="1.15" fill="#9eeeff" />
+          <circle cx="5.4" cy="15.2" r="1.15" fill="#ffdca0" />
+        </svg>
+      </div>
+      <span class="card-filigree card-filigree--gold card-filigree--tl" aria-hidden="true"></span>
+      <span class="card-filigree card-filigree--gold card-filigree--tr" aria-hidden="true"></span>
+      <span class="card-filigree card-filigree--gold card-filigree--bl" aria-hidden="true"></span>
+      <span class="card-filigree card-filigree--gold card-filigree--br" aria-hidden="true"></span>
+
+      <div class="finale-card-inner">
+        <div class="finale-monogram-bg" aria-hidden="true">
+          <svg class="finale-monogram-ring" viewBox="0 0 280 200" fill="none">
+            <ellipse cx="140" cy="100" rx="112" ry="76" stroke="rgba(232, 200, 132, 0.18)" stroke-width="1" />
+            <ellipse cx="140" cy="100" rx="102" ry="67" stroke="rgba(164, 232, 255, 0.12)" stroke-width="0.9"
+              stroke-dasharray="3 6" />
+          </svg>
+          <span class="finale-monogram-letters">A <em>&amp;</em> O</span>
+        </div>
+
+        <span class="card-kicker-pill card-kicker-pill--gold"><span class="icon-white">✨</span> Felices 6 meses, bonita
+          <span class="icon-white">✨</span></span>
+        <h2 class="finale-title">Nuestro tiempo juntos</h2>
+        <p class="finale-subtitle">Desde el 05 de junio de 2026 · Medio año caminando juntos</p>
+        <div class="card-divider card-divider--gold card-divider--sm" aria-hidden="true"><span>✦</span></div>
+
+        <div class="counter-grid" aria-label="Tiempo desde el 5 de junio de 2026">
+          <div class="counter-box">
+            <span id="counter-days" class="counter-value">0</span>
+            <span class="counter-label">Días</span>
+          </div>
+          <div class="counter-box">
+            <span id="counter-hours" class="counter-value">00</span>
+            <span class="counter-label">Horas</span>
+          </div>
+          <div class="counter-box">
+            <span id="counter-mins" class="counter-value">00</span>
+            <span class="counter-label">Minutos</span>
+          </div>
+          <div class="counter-box">
+            <span id="counter-secs" class="counter-value">00</span>
+            <span class="counter-label">Segundos</span>
+          </div>
+        </div>
+
+        <button id="wish-btn" class="finale-wish-star-btn" type="button" aria-label="Toca la estrella">
+          <span class="wish-star-orb" aria-hidden="true">
+            <span class="wish-star-ring"></span>
+            <svg class="wish-star-svg" viewBox="0 0 40 40" fill="none">
+              <defs>
+                <radialGradient id="wishStarGrad" cx="50%" cy="50%" r="52%">
+                  <stop offset="0%" stop-color="#ffffff" />
+                  <stop offset="45%" stop-color="#fff0bc" />
+                  <stop offset="100%" stop-color="#e8bd63" />
+                </radialGradient>
+              </defs>
+              <path d="M20 3.5L23.1 16.9L36.5 20L23.1 23.1L20 36.5L16.9 23.1L3.5 20L16.9 16.9L20 3.5Z"
+                fill="url(#wishStarGrad)" />
+              <circle cx="20" cy="20" r="3.4" fill="#ffffff" />
+            </svg>
+          </span>
+          <span class="wish-star-hint">Toca la estrella</span>
+        </button>
+
+        <div id="wish-reveal" class="wish-reveal" hidden>
+          <span id="wish-badge" class="wish-badge"></span>
+          <p id="wish-text" class="wish-text"></p>
+        </div>
+
+        <div class="finale-actions">
+          <button id="replay-btn" class="letter-nav-btn letter-nav-btn--ghost" type="button">
+            ↻ Volver a vivirlo
+          </button>
+          <a id="finale-vault-link" class="letter-nav-btn letter-nav-btn--gold"
+            href="https://ioliverv.github.io/TimeTogether-AO/">
+            Nuestras cartas ✦
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="exit-curtain" class="exit-curtain" aria-hidden="true" hidden></div>
+
+  <script type="module" src="./js/main.js?v=26"></script>
+</body>
+
+</html>

@@ -1,0 +1,24 @@
+/* Night sky background */
+.background-stage {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  background: linear-gradient(
+    180deg,
+    #020a24 0%,
+    #041646 32%,
+    #082974 68%,
+    #0d3b96 90%,
+    #07235e 100%
+  );
+}
+
+.aurora-canvas,
+.starfall-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
